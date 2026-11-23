@@ -50,14 +50,6 @@ A. Siahkoohi, K. Aghazade, and A. Gholami
 [[code](https://github.com/luqigroup/SVGDADMMSampler.jl)]
 [[bib](https://raw.githubusercontent.com/alisiahkoohi/alisiahkoohi.github.io/master/files/SiahkoohiAghazadeGholami_2026.bib)]
 
-**Hypernetwork-based approach for grid-independent functional data clustering**  
-A. Thatipelli and A. Siahkoohi  
-*Preprint arXiv:2602.22823*, 2026.  
-[[pdf](https://arxiv.org/abs/2602.22823)]
-[[poster](https://www.dropbox.com/scl/fi/1ss0h545hyfghvzp4bxb7/poster.pdf?rlkey=lapv8fm28s3q1wjvps48owuyb&raw=1)]
-[[code](https://github.com/luqigroup/hypercluster)]
-[[bib](https://raw.githubusercontent.com/alisiahkoohi/alisiahkoohi.github.io/master/files/ThatipelliSiahkoohi_2026.bib)]
-
 ---
 
 ### Journal papers
@@ -88,7 +80,6 @@ R. Orozco, A. Siahkoohi, M. Louboutin, and F. J. Herrmann
 [[code](https://github.com/slimgroup/ASPIRE.jl)]
 [[link](https://iopscience.iop.org/article/10.1088/1361-6420/adba3d)]
 [[bib](https://raw.githubusercontent.com/alisiahkoohi/alisiahkoohi.github.io/master/files/OrozcoSiahkoohiLouboutinEtAl_2025.bib)]
-
 
 **InvertibleNetworks.jl: A Julia package for scalable normalizing flows**  
 R. Orozco, P. Witte, M. Louboutin, A. Siahkoohi, G. Rizzuti, B. Peters, and F. J. Herrmann  
@@ -480,6 +471,14 @@ A. Siahkoohi
 ---
 
 ### Technical reports
+
+**Hypernetwork-based approach for grid-independent functional data clustering**  
+A. Thatipelli and A. Siahkoohi  
+Technical Report arXiv:2602.22823, University of Central Florida, 2026.  
+[[pdf](https://arxiv.org/abs/2602.22823)]
+[[poster](https://www.dropbox.com/scl/fi/1ss0h545hyfghvzp4bxb7/poster.pdf?rlkey=lapv8fm28s3q1wjvps48owuyb&raw=1)]
+[[code](https://github.com/luqigroup/hypercluster)]
+[[bib](https://raw.githubusercontent.com/alisiahkoohi/alisiahkoohi.github.io/master/files/ThatipelliSiahkoohi_2026.bib)]
 
 **Improving fairness and mitigating MADness in generative models**  
 P. M. Mayer, L. Luzi, A. Siahkoohi, D. H. Johnson, and R. G. Baraniuk  
