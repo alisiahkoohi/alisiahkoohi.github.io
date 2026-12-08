@@ -3,24 +3,52 @@
   <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">&#9680;</button>
   <nav class="site-menu">
     <ul>
-      <li class="nav-home"><a href="index.html">Home</a></li>
-      <li class="nav-background"><a href="background.html">Background</a></li>
-      <li class="nav-research"><a href="research.html">Research</a></li>
-      <li class="sub"><a href="research.html#preprints">Preprints</a></li>
-      <li class="sub"><a href="research.html#journal-papers">Journals</a></li>
-      <li class="sub"><a href="research.html#conference-proceedings-and-presentations">Conferences</a></li>
-      <li class="sub"><a href="research.html#thesis">Thesis</a></li>
-      <li class="sub"><a href="research.html#technical-reports">Reports</a></li>
-      <li class="nav-teaching"><a href="teaching.html">Teaching</a></li>
-      <li class="nav-random"><a href="random.html">Random</a></li>
+      <li class="nav-home"><a href="#">Home</a></li>
+      <li class="nav-background"><a href="#background">Background</a></li>
+      <li class="nav-research"><a href="#research">Research</a></li>
+      <li class="nav-teaching"><a href="#teaching">Teaching</a></li>
+      <li class="nav-publications"><a href="#publications">Publications</a></li>
+      <li class="sub"><a href="#preprints">Preprints</a></li>
+      <li class="sub"><a href="#journal-papers">Journals</a></li>
+      <li class="sub"><a href="#conference-proceedings-and-presentations">Conferences</a></li>
+      <li class="sub"><a href="#thesis">Thesis</a></li>
+      <li class="sub"><a href="#technical-reports">Reports</a></li>
+      <li class="nav-misc"><a href="#miscellaneous">Miscellaneous</a></li>
     </ul>
   </nav>
 </header>
 <script>
-  // light/dark toggle, remembered across pages
+  // light/dark toggle, remembered across visits
   document.querySelector("header.site .theme-toggle").addEventListener("click", function () {
     var root = document.documentElement, dark = root.getAttribute("data-theme") === "dark";
     if (dark) root.removeAttribute("data-theme"); else root.setAttribute("data-theme", "dark");
     try { localStorage.setItem("theme", dark ? "light" : "dark"); } catch (e) {}
+  });
+  // Menu: mark the section being read in orange as the page scrolls.
+  document.addEventListener("DOMContentLoaded", function () {
+    var links = Array.prototype.slice.call(document.querySelectorAll(".site-menu a"));
+    var items = links.map(function (a) {
+      var id = a.getAttribute("href").slice(1);
+      return { li: a.parentNode, el: id ? document.getElementById(id) : null };
+    });
+    function update() {
+      var y = window.innerHeight * 0.3, cur = items[0], sub = null;
+      items.forEach(function (it) {
+        if (it.el && it.el.getBoundingClientRect().top <= y) {
+          if (it.li.classList.contains("sub")) sub = it; else { cur = it; sub = null; }
+        }
+      });
+      if (clicked) { if (clicked.li.classList.contains("sub")) { sub = clicked; cur = items.filter(function (i) { return i.li.classList.contains("nav-publications"); })[0]; } else { cur = clicked; sub = null; } }
+      else if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) { cur = items[items.length - 1]; sub = null; }
+      items.forEach(function (it) { it.li.classList.toggle("current", it === cur || it === sub); });
+      document.querySelector(".site-menu").classList.toggle("in-research", cur.li.classList.contains("nav-publications"));   // the publication lists show only there
+    }
+    // A clicked section stays marked even when the page cannot scroll it to the top (near the end).
+    var clicked = null, unlock = function () { clicked = null; };
+    items.forEach(function (it) { it.li.querySelector("a").addEventListener("click", function () { clicked = it; setTimeout(update, 0); }); });
+    ["wheel", "touchmove", "keydown"].forEach(function (e) { window.addEventListener(e, unlock, { passive: true }); });
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
   });
 </script>

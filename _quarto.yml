@@ -1,5 +1,10 @@
 project:
   type: website
+  resources:
+    - background.html
+    - research.html
+    - teaching.html
+    - random.html
 
 website:
   title: "Ali Siahkoohi"
