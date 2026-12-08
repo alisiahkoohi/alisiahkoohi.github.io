@@ -62,13 +62,12 @@ header.site .theme-toggle:hover { background: var(--highlight-color); }
 
 /* Menu, after the previous site's contents column: plain links on a thin rule to the sections of
    this one page, the section being read in orange with an orange marker. Wide screens: a column
-   beside the text, the rule on its left. Narrow screens: a row under the name, the rule underneath,
-   without Home and Research's sections (it fits on one line on a phone). */
+   beside the text, the rule on its left. Narrow screens: no menu, as on the previous site. */
 .site-menu ul { list-style: none; margin: 0; padding: 0; }
 .site-menu li a { display: block; color: var(--dark-color); font-size: .875rem; }   /* the previous site's contents column */
 .site-menu li a:hover { color: var(--link-color); text-decoration: none; }
 .site-menu li.current > a { color: var(--link-color); border-color: var(--link-color); }   /* the section being read */
-.site-menu li.sub { display: none; }                          /* Research's sections, */
+.site-menu li.sub { display: none; }                          /* Publications' lists, */
 .site-menu li.sub a { padding-left: 1.7rem; }
 
 /* Wide screens: the menu is pinned just right of the text column (800px, centred, text 1.5em in)
@@ -83,9 +82,7 @@ header.site .theme-toggle:hover { background: var(--highlight-color); }
   header.site { margin-bottom: 1.5rem; }
 }
 @media (max-width: 1149.98px) {
-  .site-menu ul { display: flex; flex-wrap: wrap; column-gap: 1.25rem; border-bottom: 1px solid var(--menu-rule-color); }
-  .site-menu li a { margin-bottom: -1px; padding: .15rem 0 .35rem; border-bottom: 2px solid transparent; }
-  .site-menu li.nav-home { display: none; }
+  .site-menu { display: none; }   /* narrow screens: no menu, just the one page */
 }
 
 /* Section titles (Background, Research, ...): the size of "Assistant Professor", in bold. */
@@ -114,11 +111,8 @@ footer.site p { font-size: smaller; }
 /* Below 992px (the previous site's breakpoint) the name, menu and affiliation centre. */
 @media (max-width: 991.98px) {
   header.site h1, .home-meta { text-align: center; }
-  .site-menu ul { justify-content: center; }
 }
 @media (max-width: 600px) {
   body { padding: 1.5rem 1rem 5.5rem; }
-  .site-menu ul { justify-content: space-between; column-gap: .6rem; }   /* one row on a phone */
-  .site-menu li a { font-size: .875rem; }
   footer.site { left: 1rem; right: 1rem; }
 }
