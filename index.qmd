@@ -34,20 +34,6 @@ My research focuses on uncertainty quantification in computational science and e
 :::
 
 ::: {.section-block}
-## Teaching {#teaching}
-
-### 2026--2027
-
-- [Sampling Methods for Uncertainty Quantification](https://luqigroup.github.io/cap-6938/) (Spring 2027)
-- [Algorithms for Machine Learning](https://luqigroup.github.io/cap-4611/) (Fall 2026)
-
-### 2025--2026
-
-- [Sampling Methods for Uncertainty Quantification](https://luqigroup.github.io/cap-6938-spring-2026/) (Spring 2026)
-- [Algorithms for Machine Learning](https://luqigroup.github.io/cap-4611-fall-2025/) (Fall 2025)
-:::
-
-::: {.section-block}
 ## Publications {#publications}
 
 ::: {.pubs}
@@ -550,6 +536,20 @@ Technical Report arXiv:1910.00925, Georgia Institute of Technology, 2019.
 [[link](https://slim.gatech.edu/content/neural-network-augmented-wave-equation-simulation)]
 [[bib](https://raw.githubusercontent.com/alisiahkoohi/alisiahkoohi.github.io/master/files/SiahkoohiLouboutinHerrmann_2019b.bib)]
 :::
+:::
+
+::: {.section-block}
+## Teaching {#teaching}
+
+### 2026--2027
+
+- [Sampling Methods for Uncertainty Quantification](https://luqigroup.github.io/cap-6938/) (Spring 2027)
+- [Algorithms for Machine Learning](https://luqigroup.github.io/cap-4611/) (Fall 2026)
+
+### 2025--2026
+
+- [Sampling Methods for Uncertainty Quantification](https://luqigroup.github.io/cap-6938-spring-2026/) (Spring 2026)
+- [Algorithms for Machine Learning](https://luqigroup.github.io/cap-4611-fall-2025/) (Fall 2025)
 :::
 
 ::: {.section-block}
