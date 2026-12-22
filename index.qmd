@@ -183,6 +183,7 @@ A. Siahkoohi and D. Sabeddu
 *Society of Exploration Geophysicists Technical Program Expanded Abstracts*, in print, 2026.  
 [[pdf](https://arxiv.org/abs/2603.19629)]
 [[slides](https://www.dropbox.com/scl/fi/oyda3aa04mhuc4so3tgaw/slides.pdf?rlkey=9sk745sh6b1pwkmspvo70rd2d&raw=1)]
+[[video](https://www.youtube.com/watch?v=Yo7CLtlWO-A)]
 [[code](https://github.com/luqigroup/mempost)]
 [[bib](https://raw.githubusercontent.com/alisiahkoohi/alisiahkoohi.github.io/master/files/SiahkoohiSabeddu_2026.bib)]
 
